@@ -9,7 +9,7 @@ class Solution:
             if temp > 1 :
                 i += 1
                 continue
-            if temp == 1:
+            else:
                 return unique[i] 
                 break
         return 0
