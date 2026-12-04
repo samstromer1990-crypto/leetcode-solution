@@ -86,6 +86,7 @@
 | [0049-group-anagrams](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0138-copy-list-with-random-pointer](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -99,6 +100,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0086-partition-list](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0086-partition-list/) | Medium |
 | [0092-reverse-linked-list-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0092-reverse-linked-list-ii/) | Medium |
+| [0138-copy-list-with-random-pointer](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
