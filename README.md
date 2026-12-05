@@ -51,6 +51,7 @@
 | [0135-candy](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0135-candy/) | Hard |
 | [0136-single-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0137-single-number-ii/) | Medium |
+| [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0189-rotate-array/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
@@ -87,6 +88,7 @@
 | [0073-set-matrix-zeroes](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0138-copy-list-with-random-pointer/) | Medium |
+| [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -159,6 +161,7 @@
 | [0125-valid-palindrome](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0132-palindrome-partitioning-ii/) | Hard |
+| [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0306-additive-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0306-additive-number/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -187,6 +190,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0132-palindrome-partitioning-ii/) | Hard |
+| [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [1537-get-the-maximum-score](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1537-get-the-maximum-score/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -267,6 +271,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0014-longest-common-prefix/) | Easy |
+| [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,6 +325,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0070-climbing-stairs/) | Easy |
+| [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -430,4 +436,8 @@
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0130-surrounded-regions/) | Medium |
+## Brute-Force Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 <!---LeetCode Topics End-->
