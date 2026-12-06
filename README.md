@@ -121,6 +121,7 @@
 | [0069-sqrtx](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0070-climbing-stairs/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0171-excel-sheet-column-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0189-rotate-array/) | Medium |
 | [1250-check-if-it-is-a-good-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1250-check-if-it-is-a-good-array/) | Hard |
 ## Recursion
@@ -162,6 +163,7 @@
 | [0131-palindrome-partitioning](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
+| [0171-excel-sheet-column-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0306-additive-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0306-additive-number/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
