@@ -444,4 +444,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->
