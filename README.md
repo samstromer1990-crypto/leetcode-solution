@@ -90,6 +90,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
+| [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -166,6 +167,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0171-excel-sheet-column-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0171-excel-sheet-column-number/) | Easy |
+| [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0306-additive-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0306-additive-number/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -306,6 +308,7 @@
 | [0090-subsets-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0090-subsets-ii/) | Medium |
 | [0136-single-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0137-single-number-ii/) | Medium |
+| [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -354,6 +357,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -362,6 +366,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -430,6 +435,7 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
+| [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -450,4 +456,12 @@
 | [0175-combine-two-tables](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0175-combine-two-tables/) | Easy |
 | [0176-second-highest-salary](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0176-second-highest-salary/) | Medium |
 | [0177-nth-highest-salary](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0177-nth-highest-salary/) | Medium |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 <!---LeetCode Topics End-->
