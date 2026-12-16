@@ -74,6 +74,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0053-maximum-subarray](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
+| [0190-reverse-bits](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0190-reverse-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -309,6 +310,7 @@
 | [0136-single-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0137-single-number-ii/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0190-reverse-bits](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0190-reverse-bits/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
