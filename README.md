@@ -54,6 +54,7 @@
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0189-rotate-array/) | Medium |
+| [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [1250-check-if-it-is-a-good-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1250-check-if-it-is-a-good-array/) | Hard |
 | [1537-get-the-maximum-score](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1537-get-the-maximum-score/) | Hard |
@@ -242,6 +243,7 @@
 | [0079-word-search](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0079-word-search/) | Medium |
 | [0085-maximal-rectangle](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0085-maximal-rectangle/) | Hard |
 | [0130-surrounded-regions](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0130-surrounded-regions/) | Medium |
+| [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -380,6 +382,7 @@
 | [0099-recover-binary-search-tree](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0100-same-tree/) | Easy |
 | [0130-surrounded-regions](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0130-surrounded-regions/) | Medium |
+| [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -445,11 +448,13 @@
 | ------- | ------- |
 | [0100-same-tree](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0100-same-tree/) | Easy |
 | [0130-surrounded-regions](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0130-surrounded-regions/) | Medium |
+| [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0130-surrounded-regions/) | Medium |
+| [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
 ## Brute-Force Search
 | Problem Name | Difficulty |
 | ------- | ------- |
