@@ -94,6 +94,7 @@
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0202-happy-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0202-happy-number/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -128,6 +129,7 @@
 | [0171-excel-sheet-column-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0172-factorial-trailing-zeroes](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0189-rotate-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0189-rotate-array/) | Medium |
+| [0202-happy-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0202-happy-number/) | Easy |
 | [1250-check-if-it-is-a-good-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1250-check-if-it-is-a-good-array/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
@@ -220,6 +222,7 @@
 | [0088-merge-sorted-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0189-rotate-array/) | Medium |
+| [0202-happy-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0202-happy-number/) | Easy |
 | [1537-get-the-maximum-score](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1537-get-the-maximum-score/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
@@ -478,4 +481,8 @@
 | ------- | ------- |
 | [0192-word-frequency](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0192-word-frequency/) | Medium |
 | [0193-valid-phone-numbers](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0193-valid-phone-numbers/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
