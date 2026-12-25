@@ -58,6 +58,7 @@
 | [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0213-house-robber-ii/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0217-contains-duplicate](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0217-contains-duplicate/) | Easy |
 | [1250-check-if-it-is-a-good-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1250-check-if-it-is-a-good-array/) | Hard |
 | [1537-get-the-maximum-score](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1537-get-the-maximum-score/) | Hard |
 ## Binary Search
@@ -97,6 +98,7 @@
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0202-happy-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0202-happy-number/) | Easy |
+| [0217-contains-duplicate](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0217-contains-duplicate/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -284,6 +286,7 @@
 | [0088-merge-sorted-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0217-contains-duplicate](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0217-contains-duplicate/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
