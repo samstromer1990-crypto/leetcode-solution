@@ -56,6 +56,7 @@
 | [0169-majority-element](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0189-rotate-array/) | Medium |
 | [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
+| [0212-word-search-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0212-word-search-ii/) | Hard |
 | [0213-house-robber-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0213-house-robber-ii/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0217-contains-duplicate/) | Easy |
@@ -177,6 +178,7 @@
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0171-excel-sheet-column-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0212-word-search-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0212-word-search-ii/) | Hard |
 | [0306-additive-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0306-additive-number/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -252,6 +254,7 @@
 | [0085-maximal-rectangle](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0085-maximal-rectangle/) | Hard |
 | [0130-surrounded-regions](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
+| [0212-word-search-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0212-word-search-ii/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -273,6 +276,7 @@
 | [0093-restore-ip-addresses](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0095-unique-binary-search-trees-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0212-word-search-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0212-word-search-ii/) | Hard |
 | [0306-additive-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0306-additive-number/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -292,6 +296,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
+| [0212-word-search-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0212-word-search-ii/) | Hard |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
