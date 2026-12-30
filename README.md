@@ -61,6 +61,7 @@
 | [0213-house-robber-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0213-house-robber-ii/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [1250-check-if-it-is-a-good-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1250-check-if-it-is-a-good-array/) | Hard |
 | [1537-get-the-maximum-score](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1537-get-the-maximum-score/) | Hard |
 ## Binary Search
@@ -101,6 +102,7 @@
 | [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0202-happy-number](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0219-contains-duplicate-ii/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -461,6 +463,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0187-repeated-dna-sequences](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0219-contains-duplicate-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0219-contains-duplicate-ii/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
