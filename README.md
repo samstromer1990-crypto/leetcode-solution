@@ -62,6 +62,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0221-maximal-square](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0221-maximal-square/) | Medium |
 | [1250-check-if-it-is-a-good-array](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1250-check-if-it-is-a-good-array/) | Hard |
 | [1537-get-the-maximum-score](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1537-get-the-maximum-score/) | Hard |
 ## Binary Search
@@ -212,6 +213,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0139-word-break/) | Medium |
 | [0213-house-robber-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0213-house-robber-ii/) | Medium |
+| [0221-maximal-square](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0221-maximal-square/) | Medium |
 | [1537-get-the-maximum-score](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/1537-get-the-maximum-score/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -258,6 +260,7 @@
 | [0130-surrounded-regions](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
 | [0212-word-search-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0212-word-search-ii/) | Hard |
+| [0221-maximal-square](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0221-maximal-square/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
