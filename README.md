@@ -117,6 +117,7 @@
 | [0086-partition-list](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0086-partition-list/) | Medium |
 | [0092-reverse-linked-list-ii](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0138-copy-list-with-random-pointer/) | Medium |
+| [0203-remove-linked-list-elements](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0203-remove-linked-list-elements/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -149,6 +150,7 @@
 | [0024-swap-nodes-in-pairs](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0050-powx-n](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0050-powx-n/) | Medium |
 | [0060-permutation-sequence](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0060-permutation-sequence/) | Hard |
+| [0203-remove-linked-list-elements](https://github.com/samstromer1990-crypto/leetcode-solution/tree/main/0203-remove-linked-list-elements/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
